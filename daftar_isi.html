@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Isi - Hijau Pastel Hitam</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* Latar belakang Hijau Pastel */
+            background-color: #e8f5e9; 
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            /* Poin 1: Ukuran Kertas A4 */
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            background: white;
+            /* Poin 7: Margin 3,3,3,3 */
+            padding: 3cm; 
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            /* Poin 3 & 8: Arial & Spasi 1,5 */
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+            color: #000000; /* Tulisan HITAM pekat */
+        }
+
+        h1 {
+            /* Poin 2 & 4: Arial Bold & Size 18pt */
+            font-weight: bold;
+            font-size: 18pt;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #000000; /* Judul HITAM */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .item {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 12px;
+            gap: 8px;
+            text-decoration: none;
+            color: #000000; /* Link HITAM */
+            /* Poin 6: Isi Teks 12pt */
+            font-size: 12pt;
+        }
+
+        .judul {
+            flex-shrink: 0;
+        }
+
+        .titik {
+            flex-grow: 1;
+            border-bottom: 2px dotted #000000; /* Titik-titik HITAM */
+            height: 14px;
+        }
+
+        .halaman {
+            flex-shrink: 0;
+            min-width: 25px;
+            text-align: right;
+            font-weight: bold;
+        }
+.nav-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #2e7d32;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: bold;
+        z-index: 100;
+    }
+        /* Indentasi sesuai sistematika */
+        .indent-1 { padding-left: 25px; }
+        .indent-2 { padding-left: 50px; }
+
+        /* Responsif agar tidak gepeng di HP */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem; /* Margin menyesuaikan layar kecil */
+                min-height: auto;
+            }
+            h1 { font-size: 16pt; }
+        }
+    </style>
+</head>
+<body>
+<a href="index.html" class="nav-btn">kembali</a>
+    <div class="container">
+        <h1>DAFTAR ISI</h1>
+
+        <a href="index.html" class="item">
+            <span class="judul">Cover</span>
+            <span class="titik"></span>
+            <span class="halaman">i</span>
+        </a>
+        <a href="kata_pengantar.html" class="item">
+            <span class="judul">Kata Pengantar</span>
+            <span class="titik"></span>
+            <span class="halaman">ii</span>
+        </a>
+        <a href="daftar_isi.html" class="item">
+            <span class="judul">Daftar Isi</span>
+            <span class="titik"></span>
+            <span class="halaman">iii</span>
+        </a>
+        <a href="isi.html" class="item">
+            <span class="judul">Isi</span>
+            <span class="titik"></span>
+            <span class="halaman">iv</span>
+        </a>
+
+        <div class="item indent-1">
+            <span class="judul">A. Gambaran umum</span>
+            <span class="titik"></span>
+        </div>
+
+        <div class="item indent-2">
+            <span class="judul">a) Sejarah Makanan</span>
+            <span class="titik"></span>
+        </div>
+        <div class="item indent-2">
+            <span class="judul">b) Pelestarian Makanan</span>
+            <span class="titik"></span>
+        </div>
+        <div class="item indent-2">
+            <span class="judul">c) Kandungan Gizi</span>
+            <span class="titik"></span>
+        </div>
+        <div class="item indent-2">
+            <span class="judul">d) Pandangan Agama</span>
+            <span class="titik"></span>
+        </div>
+
+        <div class="item indent-1">
+            <span class="judul">B. Alat Dan Bahan</span>
+            <span class="titik"></span>
+        </div>
+        <div class="item indent-1">
+            <span class="judul">C. Langkah - Langkah</span>
+            <span class="titik"></span>
+        </div>
+
+        <a href="penutup.html" class="item" style="margin-top: 20px;">
+            <span class="judul">Penutup</span>
+            <span class="titik"></span>
+            <span class="halaman">v</span>
+        </a>
+        <a href="pustaka.html" class="item">
+            <span class="judul">Daftar Pustaka</span>
+            <span class="titik"></span>
+            <span class="halaman">vi</span>
+        </a>
+    </div>
+
+</body>
+</html>

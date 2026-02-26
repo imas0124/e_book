@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kata Pengantar</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        /* Mengubah latar belakang menjadi hijau pastel */
+        background: #e8f5e9; 
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+        min-height: 100vh;
+    }
+
+    .container {
+        /* Poin 1: Ukuran Kertas A4 */
+        width: 100%;
+        max-width: 210mm; 
+        min-height: 297mm;
+        background: white;
+        
+        /* Poin 7: Margin (3,3,3,3) */
+        padding: 3cm; 
+        
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        
+        /* Poin 3: Jenis Font Arial */
+        font-family: Arial, Helvetica, sans-serif; 
+        
+        /* Poin 8: Spasi 1,5 */
+        line-height: 1.5; 
+        color: #333;
+    }
+
+    h1 {
+        /* Poin 2 & 4: Arial Bold & Size 18 */
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 18pt; 
+        text-align: center;
+        margin-bottom: 40px;
+        /* Warna judul disesuaikan agar cocok dengan hijau pastel */
+        color: #2e7d32; 
+        text-transform: uppercase;
+    }
+
+    p {
+        /* Poin 6: Size 12 */
+        font-size: 12pt; 
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+.nav-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #2e7d32;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: bold;
+        z-index: 100;
+    }
+    /* Solusi agar tidak "Gepeng" di HP */
+    @media (max-width: 768px) {
+        .container {
+            /* Margin diperkecil otomatis di layar kecil agar teks tidak terhimpit */
+            padding: 1.5rem; 
+            min-height: auto;
+            width: 100%;
+        }
+        h1 { font-size: 16pt; }
+        p { text-align: left; } 
+    }
+</style>
+</head>
+
+<body>
+<a href="index.html" class="nav-btn">kembali</a>
+<div class="container">
+    <h1>KATA PENGANTAR</h1>
+
+    <p>
+        Puji syukur ke hadirat Tuhan Yang Maha Esa karena e-book digital ini dapat disusun dengan baik. 
+        E-book ini disusun sebagai media pembelajaran yang menggabungkan kekayaan budaya nusantara dengan 
+        materi pembelajaran Bahasa Indonesia, khususnya teks prosedur.
+    </p>
+
+    <p>
+        E-book ini membahas salah satu makanan khas dari Sumatra Barat, yaitu Tumbang Pisang, 
+        yang merupakan makanan tradisional berbahan dasar pisang. Melalui e-book ini, diharapkan 
+        siswa tidak hanya mengenal budaya kuliner daerah, tetapi juga mampu memahami struktur, 
+        ciri, dan contoh teks prosedur secara nyata.
+    </p>
+
+    <p>
+        Semoga e-book ini bermanfaat sebagai sumber belajar dan menambah wawasan pembaca.
+    </p>
+</div>
+
+</body>
+</html>
